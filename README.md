@@ -1,4 +1,5 @@
-# TRS Custom RPM Deployment & Simulation Framework
+# TRS Enterprise Package & Repository Management 
+# Ansible + Nexus Artifactory + Podman 
 
 This repository provides a fully automated local simulation environment for deploying custom RPM packages to a RHEL/Rocky Linux client container using **Ansible** and a mock **Nginx-based repository mirror**.
 
